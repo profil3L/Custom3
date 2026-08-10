@@ -150,6 +150,16 @@ The PDF (${dt}, ${$t} MB) was just downloaded \u2014 please attach it to this me
         ::selection { background: rgba(205,219,44,0.3); }
         input, select { transition: border-color .18s ease, box-shadow .18s ease, background .18s ease; }
         select { border-radius: 11px !important; cursor: pointer; }
+        select option {
+          background-color: #1a1f33;
+          color: #eef2f6;
+          padding: 8px 10px;
+        }
+        select option:checked,
+        select option:hover {
+          background-color: #cddb2c;
+          color: #181c06;
+        }
         button {
           border-radius: 11px !important;
           transition: background .18s ease, border-color .18s ease, color .18s ease,
